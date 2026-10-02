@@ -71,7 +71,7 @@ export class TimetableService {
       institute_id: instituteId,
       day: data.day,
       subject_id: data.subjectId,
-      teacherId: data.teacherId,
+      teacher_id: data.teacherId,
       section_id: data.sectionId,
       start_time: data.startTime,
       end_time: data.endTime,
